@@ -4,6 +4,8 @@
 
 Shrine Player is a desktop video player built with Rust, designed around a clean interface, customizable themes and a dedicated local video library.
 
+Discord server:
+Coming soon
 ---
 
 ## Overview
